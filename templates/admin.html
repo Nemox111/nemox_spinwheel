@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<h2>Admin Panel</h2>
+
+<h3>Logins</h3>
+<pre>
+{% for line in logins %}
+{{ line }}
+{% endfor %}
+</pre>
+
+<h3>Spin Results</h3>
+<pre>
+{% for line in spins %}
+{{ line }}
+{% endfor %}
+</pre>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Nemox CPM Spin Wheel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h2>🎡 Nemox Spin Wheel - CPM Theme (Premium)</h2>
+  <p class="note">Testing environment. Do NOT use real credentials.</p>
+
+  <div id="loginBox" class="box">
+    <input id="email" placeholder="Email (Testing)">
+    <input id="password" type="password" placeholder="Password (Dummy)">
+    <button onclick="login()">Save Login</button>
+  </div>
+
+  <div id="spinBox" class="box" style="display:none;">
+    <input id="chance" placeholder="Chance Password">
+    <div id="bonusIndicator"></div>
+
+    <div class="wheel-container">
+      <canvas id="wheel"></canvas>
+      <div class="pointer">▼</div>
+    </div>
+
+    <button class="spin-btn" onclick="spin()">SPIN</button>
+    <button id="claimBtn" style="display:none;">Claim Your Reward</button>
+    <p id="spinsLeft"></p>
+  </div>
+
+  <h3 id="result"></h3>
+
+</div>
+
+<!-- Sounds -->
+<audio id="tickSound" src="/static/sounds/tick.mp3" preload="auto"></audio>
+<audio id="cheerSound" src="/static/sounds/cheer.mp3" preload="auto"></audio>
+
+<script src="/static/wheel.js"></script>
+</body>
+</html>
